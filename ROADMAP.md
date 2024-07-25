@@ -7,15 +7,15 @@
 * Movement animation following path
 * Attack animations
 * Weapon sprites (Banana)
-- Throwing Axe
-- Sword
-- Whip
-- Mace
-- Dagger
-- Bow
+  - Throwing Axe
+  - Sword
+  - Whip
+  - Mace
+  - Dagger
+  - Bow
 * Item sprites (Banana)
-- Potion(s)
-- Bandage
+  - Potion(s)
+  - Bandage
 * Selection of characters
 * Player select and move units
 
