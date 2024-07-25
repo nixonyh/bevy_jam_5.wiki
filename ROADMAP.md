@@ -24,4 +24,5 @@ Roadmap:
 * Add Inventory Component
 * Add Item entity bundle
 * Mechant shop modal
-
+* Spawn monsters at start of night
+* Player unit deployment + set equipment at start of night
