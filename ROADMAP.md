@@ -1,7 +1,7 @@
 * Create Stat Bundles for Monsters, Heros and Buildings components (Nixon)
 * Add Stat Bundles to game object entities (Nixon)
 * Display Health bars above characters (Nixon)
-* Move camera (David)
+* ~Move camera (David)~
 * Movement Visualisation (David)
 * Path finding 
 * Movement animation following path
