@@ -18,4 +18,7 @@
   - Bandage
 * Selection of characters
 * Player select and move units
+* Add Inventory Component
+* Add Item entity bundle
+* Mechant shop modal
 
