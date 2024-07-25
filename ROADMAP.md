@@ -4,7 +4,7 @@ Done:
 Roadmap:
 * Create Stat Bundles for Monsters, Heros and Buildings components (Nixon)
 * Add Stat Bundles to game object entities (Nixon)
-* Display Health bars above characters (Nixon)
+* ~Display Health bars above characters (Nixon)~
 * Movement Visualisation (David)
 * Path finding 
 * Movement animation following path
