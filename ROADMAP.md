@@ -14,7 +14,7 @@
   - Dagger
   - Bow
 * Item sprites (Banana)
-  - Potion(s)
+  - Potion(s) -> potion of healing (heals 3 hp), potion of health +1 max hp, potion of strength +X damage for Y turns, potion of speed +X movement for Y turns, potion of fire (sets some tiles on fire when you throw it)
   - Bandage
 * Selection of characters
 * Player select and move units
