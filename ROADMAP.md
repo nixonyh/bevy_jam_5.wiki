@@ -13,10 +13,10 @@ Done:
 - [x] Movement animation following path (Nixon)
 - [x] Item sprites (Banana)
   - Potion(s) -> potion of healing (heals 3 hp), potion of health +1 max hp, potion of strength +X damage for Y turns, potion of speed +X movement for Y 
+- [x] Movement Visualisation (David)
 
 Roadmap:
 - [ ] Create Stat Bundles for Monsters, Heros and Buildings components (Nixon)
-- [ ] Movement Visualisation (David)
 - [ ] Attack animations
 turns, potion of fire (sets some tiles on fire when you throw it)
   - Bandage
