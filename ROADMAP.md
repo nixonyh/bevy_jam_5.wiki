@@ -3,13 +3,13 @@ Done:
 
 Roadmap:
 * Create Stat Bundles for Monsters, Heros and Buildings components (Nixon)
-* Add Stat Bundles to game object entities (Nixon)
-* ~Display Health bars above characters (Nixon)~
-* Movement Visualisation (David)
-* Path finding 
-* Movement animation following path
+- [x] Add Stat Bundles to game object entities (Nixon)
+- [x] Display Health bars above characters (Nixon)
+- [ ] Movement Visualisation (David)
+- [x] Path finding 
+- [ ] Movement animation following path (Nixon)
 * Attack animations
-* Weapon sprites (Banana)
+- [x] Weapon sprites (Banana)
   - Throwing Axe
   - Sword
   - Whip
