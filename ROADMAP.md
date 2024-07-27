@@ -1,5 +1,5 @@
 Done:
-* Move camera (David)
+- [x] Move camera (David)
 - [x] Add Stat Bundles to game object entities (Nixon)
 - [x] Display Health bars above characters (Nixon)
 - [x] Path finding 
