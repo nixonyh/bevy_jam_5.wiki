@@ -16,10 +16,9 @@ Done:
 - [x] Movement Visualisation (David)
 - [x] [Code] Selection of characters
 - [x] Merchant shop modal
-
+- [x] [Code] Create Stat Bundles for Monsters, Heros and Buildings components (Nixon)
 
 Roadmap:
-- [ ] [Code] Create Stat Bundles for Monsters, Heros and Buildings components (Nixon)
 - [ ] [Code] Attack animations
 - [ ] [Art] Fire tile
 - [ ] [Code] Player select and move units
